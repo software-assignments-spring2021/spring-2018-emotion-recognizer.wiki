@@ -6,7 +6,7 @@
 * Jenkins
 * No code to do unit testing on
 
-What can be improved:
+# What can be improved:
 * Frequency of standups
 * Communication
 * Organizing tasks/ updating them when they are in progress
